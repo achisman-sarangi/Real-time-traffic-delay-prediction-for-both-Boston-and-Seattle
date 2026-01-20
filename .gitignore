@@ -1,0 +1,6 @@
+*.csv
+*.csv.gz
+*.txt
+*.parquet
+Seattle metro Google transit data/
+data/

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1764509833426,"sparkVersion":"3.5.1","uid":"VectorAssembler_6bc585933864","paramMap":{"inputCols":["hour_of_day","day_of_week","avg_temp","max_rain","prev_delay"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_6bc585933864__output"}}
